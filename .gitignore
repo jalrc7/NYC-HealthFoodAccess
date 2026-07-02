@@ -1,0 +1,23 @@
+# Mac
+.DS_Store
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Large/local data files
+datasets/
+outputs/
+
+# Scratch/testing folders
+testing/
+nononnooooo/
+nononnoooo/
+
+# Temporary Excel files
+~$*.xlsx
